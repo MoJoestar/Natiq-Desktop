@@ -1,0 +1,14 @@
+build/
+out/
+.vs/
+.vscode/
+CMakeUserPresets.json
+CMakeLists.txt.user*
+*.user
+__pycache__/
+.venv/
+venv/
+.env
+*.log
+data/
+*.zip

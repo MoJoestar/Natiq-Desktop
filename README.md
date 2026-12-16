@@ -1,23 +1,11 @@
-# Natiq Desktop
+# Golden data tools
+Need: Node 20+ and a clone of the website repo `Natiq` (read only; nothing in it is changed).
 
-Native Windows application (C++ / Qt 6) for Natiq, the Arabic Sign Language interpreter for service counters.
-The website (separate repository `Natiq`) is frozen and is only used as a reference.
+Regenerate the golden test data (needs the Arabic export, which is NOT committed):
+    node tools/golden/make_golden.mjs --site <path to Natiq repo> --samples <natiq-samples.json> --out tests/golden
 
-Product name: **Natiq** (Latin letters only).
+JavaScript baseline accuracy:
+    node tools/golden/baseline_accuracy.mjs --site <path to Natiq repo> --samples <natiq-samples.json> --lang ar --out docs/baseline_js_ar.json
 
-## Build on Windows (development)
-1. Install the tools listed in `docs/SETUP_WINDOWS.md`.
-2. Open Qt Creator -> File -> Open File or Project -> select `CMakeLists.txt`.
-3. Choose the kit **Desktop Qt 6.x MSVC2022 64bit**, press **Configure Project**.
-4. Press the green **Run** button. The "Natiq" launcher window opens.
-5. Tests: menu Build -> Run All Tests (or `ctest` in the build folder).
-
-## Layout
-- `src/core/`  no GUI code: conversation, later recognition, storage (testable without a screen)
-- `src/app/`   Qt Widgets application
-- `tests/`     QtTest unit tests
-- `sidecar/`   Python MediaPipe hand-tracking process (not started yet)
-- `tools/`     helper scripts, e.g. golden-data generators (not started yet)
-- `docs/`      architecture, decisions, changelog, one report per milestone
-
-See `docs/ARCHITECTURE.md` and `docs/CHANGELOG.md`.
+The scripts copy `public/sign.js` and `public/recog.js` to a temporary folder, replace only their first (browser import) line, and run them in Node.
+Output is deterministic: running twice gives identical files.

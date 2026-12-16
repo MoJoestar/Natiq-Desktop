@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "siteCommit": "9e8880c",
+  "signJsSha256": "3be7b18d75420653988e2e9e2134b4dcbc66b17f6952fef174a68ac7f6099bef",
+  "recogJsSha256": "313fc5861616f478f502be58d3999dd3ad643fe528eaf52ac51e61efdcb78c76",
+  "node": "v22.23.5",
+  "lang": "ar",
+  "seconds": 1.98
+ },
+ "summary": [
+  {
+   "family": "still",
+   "correct": 612,
+   "total": 620,
+   "accuracy": 0.9871,
+   "per": [
+    {
+     "sign": "ar:اراك لاحقا",
+     "correct": 20,
+     "total": 20,
+     "accuracy": 1
+    },
+    {
+     "sign": "ar:ال",
+     "correct": 20,
+     "total": 20,
+     "accuracy": 1
+    },
+    {
+     "sign": "ar:ب",
+     "correct": 20,
+     "total": 20,
+     "accuracy": 1
+    },
+    {
+     "sign": "ar:ة",
+     "correct": 20,
+     "total": 20,
+     "accuracy": 1
+    },
+    {
+     "sign": "ar:ت",
+     "correct": 20,
+     "total": 20,
+     "accuracy": 1
+    },
+    {
+     "sign": "ar:ث",
+     "correct": 20,
+     "total": 20,
+     "accuracy": 1
+    },
+    {
+     "sign": "ar:ج",
+     "correct": 10,
+     "total": 10,
+     "accuracy": 1
+    },
+    {
+     "sign": "ar:ح",
+     "correct": 20,
+     "total": 20,
+     "accuracy": 1
+    },
+    {
+     "sign": "ar:د",
+     "correct": 10,
+     "total": 10,
+     "accuracy": 1
+    },
+    {
+     "sign": "ar:ذ",
+     "correct": 18,
+     "total": 20,
+     "accuracy": 0.9
+    },
+    {
+     "sign": "ar:ر",
+     "correct": 20,
+     "total": 20,
+     "accuracy": 1
+    },
+    {
+     "sign": "ar:ز",
+     "correct": 20,
+     "total": 20,
+     "accuracy": 1
+    },
+    {
+     "sign": "ar:س",
+     "correct": 20,
+     "total": 20,
+     "accuracy": 1
+    },
+    {
+     "sign": "ar:ش",
+     "correct": 20,
+     "total": 20,
+     "accuracy": 1
+    },
+    {
+     "sign": "ar:ص",
+     "correct": 20,
+     "total": 20,
+     "accuracy": 1
+    },
+    {
+     "sign": "ar:ض",
+     "correct": 20,
+     "total": 20,
+     "accuracy": 1
+    },
+    {
+     "sign": "ar:ط",
+     "correct": 20,
+     "total": 20,
+     "accuracy": 1
+    },
+    {
+     "sign": "ar:ظ",
+     "correct": 20,
+     "total": 20,
+     "accuracy": 1
+    },
+    {
+     "sign": "ar:ع",
+     "correct": 20,
+     "total": 20,
+     "accuracy": 1
+    },
+    {
+     "sign": "ar:غ",
+     "correct": 20,
+     "total": 20,
+     "accuracy": 1
+    },
+    {
+     "sign": "ar:ف",
+     "correct": 19,
+     "total": 20,
+     "accuracy": 0.95
+    },
+    {
+     "sign": "ar:ق",
+     "correct": 20,
+     "total": 20,
+     "accuracy": 1
+    },
+    {
+     "sign": "ar:ك",
+     "correct": 20,
+     "total": 20,
+     "accuracy": 1
+    },
+    {
+     "sign": "ar:ل",
+     "correct": 15,
+     "total": 20,
+     "accuracy": 0.75
+    },
+    {
+     "sign": "ar:لا",
+     "correct": 20,
+     "total": 20,
+     "accuracy": 1
+    },
+    {
+     "sign": "ar:لست متأكد",
+     "correct": 20,
+     "total": 20,
+     "accuracy": 1
+    },
+    {
+     "sign": "ar:م",
+     "correct": 20,
+     "total": 20,
+     "accuracy": 1
+    },
+    {
+     "sign": "ar:موافق",
+     "correct": 20,
+     "total": 20,
+     "accuracy": 1
+    },
+    {
+     "sign": "ar:ن",
+     "correct": 20,
+     "total": 20,
+     "accuracy": 1
+    },
+    {
+     "sign": "ar:ه",
+     "correct": 20,
+     "total": 20,
+     "accuracy": 1
+    },
+    {
+     "sign": "ar:و",
+     "correct": 20,
+     "total": 20,
+     "accuracy": 1
+    },
+    {
+     "sign": "ar:ي",
+     "correct": 20,
+     "total": 20,
+     "accuracy": 1
+    }
+   ],
+   "confusions": {
+    "ar:ذ → ar:ب": 1,
+    "ar:ذ → ar:لست متأكد": 1,
+    "ar:ف → ar:ب": 1,
+    "ar:ل → ar:ص": 2,
+    "ar:ل → ar:ض": 3
+   }
+  },
+  {
+   "family": "moving",
+   "correct": 34,
+   "total": 35,
+   "accuracy": 0.9714,
+   "per": [
+    {
+     "sign": "ar:اسمك ايه",
+     "correct": 7,
+     "total": 8,
+     "accuracy": 0.875
+    },
+    {
+     "sign": "ar:الحمدلله كويس",
+     "correct": 8,
+     "total": 8,
+     "accuracy": 1
+    },
+    {
+     "sign": "ar:عامل ايه",
+     "correct": 7,
+     "total": 7,
+     "accuracy": 1
+    },
+    {
+     "sign": "ar:عندك كام سنه",
+     "correct": 8,
+     "total": 8,
+     "accuracy": 1
+    },
+    {
+     "sign": "ar:يساعد",
+     "correct": 4,
+     "total": 4,
+     "accuracy": 1
+    }
+   ],
+   "confusions": {
+    "ar:اسمك ايه → ar:عامل ايه": 1
+   }
+  }
+ ]
+}
